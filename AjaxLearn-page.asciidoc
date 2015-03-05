@@ -4,3 +4,6 @@ Welcome to the Ajax wiki!
 so How about ajax ,what is A-J-A-X?
 is something strange ajax 
 https://drive.google.com/file/d/0B7H09UV2wIf5NG5GZDJrSmZOY0k/view?usp=sharing[Demo]
+
+and what does ajax can do ?
+we use it do 
